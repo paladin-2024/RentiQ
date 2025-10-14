@@ -90,4 +90,5 @@ class DefaultFirebaseOptions {
     storageBucket: 'online-car-shop-e732b.firebasestorage.app',
     measurementId: 'G-D85PNMKEJ4',
   );
+
 }
