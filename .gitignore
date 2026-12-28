@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Generated from the .arb files by `flutter pub get` or any build
+/lib/l10n/l10n*.dart

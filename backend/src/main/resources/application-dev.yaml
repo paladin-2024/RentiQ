@@ -1,0 +1,11 @@
+# Local development: throwaway secret, sample data, made-up exchange rate.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5440/rentiq
+    username: rentiq
+    password: rentiq
+  flyway.locations: classpath:db/migration,classpath:db/sample
+app:
+  jwt-secret: development-only-secret-do-not-deploy
+  usd-cdf-rate: 2500
+  allowed-origins: http://localhost:*

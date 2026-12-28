@@ -1,0 +1,175 @@
+{
+  "@@locale": "fr",
+  "navExplore": "Explorer",
+  "navTrips": "Trajets",
+  "navAccount": "Compte",
+  "navPlanning": "Planning",
+  "navRequests": "Demandes",
+  "navFleet": "Voitures",
+  "exploreTitle": "Trouvez une voiture libre",
+  "chooseDates": "Choisir les dates",
+  "clearDates": "Effacer les dates",
+  "pickDates": "Prise et retour",
+  "allCars": "Toutes",
+  "suv": "SUV",
+  "sedan": "Berline",
+  "pickup": "Pick-up",
+  "minibus": "Minibus",
+  "noCarsTitle": "Aucune voiture ici",
+  "noCarsBody": "Essayez une autre catégorie ou une autre ville.",
+  "freeOnDates": "Libre à vos dates",
+  "takenOnDates": "Réservée à vos dates",
+  "automatic": "Automatique",
+  "manual": "Manuelle",
+  "fourByFour": "4x4",
+  "drawingNote": "Dessin du type de voiture, pas une photo.",
+  "legendBooked": "Déjà réservé",
+  "legendYours": "Vos dates",
+  "previousMonth": "Mois précédent",
+  "nextMonth": "Mois suivant",
+  "tapPickup": "Touchez le jour de prise",
+  "tapReturn": "Touchez le jour de retour",
+  "book": "Réserver",
+  "companyCannotBook": "Un compte agence ne peut pas réserver.",
+  "reviewTitle": "Votre demande",
+  "pickupDay": "Prise",
+  "returnDay": "Retour",
+  "total": "Total",
+  "howPay": "Comment payer",
+  "payNote": "RentiQ ne prélève rien. Vous payez l’agence directement.",
+  "cash": "Espèces",
+  "sendRequest": "Envoyer la demande",
+  "bookingUnsure": "La connexion a coupé. Vérifiez vos trajets avant de réessayer.",
+  "sentTitle": "Demande envoyée",
+  "sentBody": "L’agence a 24 heures pour répondre. La voiture vous est gardée jusque-là.",
+  "done": "Terminé",
+  "noTripsTitle": "Aucun trajet prévu",
+  "noTripsBody": "Vos demandes et réservations apparaîtront ici.",
+  "findCar": "Trouver une voiture",
+  "pastTrips": "Terminés et annulés",
+  "tripsSignInTitle": "Connectez-vous pour voir vos trajets",
+  "tripsSignInBody": "Vous pouvez chercher une voiture sans compte.",
+  "cancelTitle": "Annuler cette réservation ?",
+  "keepBooking": "Garder",
+  "cancelBooking": "Annuler la réservation",
+  "bookingCancelled": "Réservation annulée",
+  "statusPending": "En attente de réponse",
+  "statusConfirmed": "Confirmée",
+  "statusDeclined": "Refusée",
+  "statusCancelled": "Annulée",
+  "statusExpired": "Expirée sans réponse",
+  "noRequestsTitle": "Aucune demande en attente",
+  "noRequestsBody": "Les nouvelles demandes apparaîtront ici. Vous avez 24 heures pour répondre.",
+  "confirmedTitle": "Confirmées",
+  "accept": "Accepter",
+  "decline": "Refuser",
+  "requestAccepted": "Demande acceptée",
+  "requestDeclined": "Demande refusée",
+  "noFleetTitle": "Ajoutez votre première voiture",
+  "noFleetBody": "Les clients la verront dès qu’elle est enregistrée.",
+  "addCar": "Ajouter une voiture",
+  "editCar": "Modifier la voiture",
+  "saveCar": "Enregistrer la voiture",
+  "carSaved": "Voiture enregistrée",
+  "hiddenCar": "Masquée aux clients",
+  "make": "Marque",
+  "model": "Modèle",
+  "year": "Année",
+  "seatCount": "Places",
+  "category": "Catégorie",
+  "plate": "Plaque",
+  "pricePerDay": "Prix par jour",
+  "showToRenters": "Visible par les clients",
+  "signIn": "Se connecter",
+  "signInTitle": "Bon retour parmi nous",
+  "createAccount": "Créer le compte",
+  "createAccountTitle": "Créez votre compte",
+  "haveAccount": "J’ai déjà un compte",
+  "noAccount": "Créer un compte",
+  "iRent": "Je loue une voiture",
+  "iOwnCompany": "J’ai une agence",
+  "companyName": "Nom de l’agence",
+  "city": "Ville",
+  "fullName": "Nom complet",
+  "phone": "Téléphone",
+  "email": "E-mail",
+  "password": "Mot de passe",
+  "passwordRule": "8 caractères au minimum",
+  "showPassword": "Afficher le mot de passe",
+  "hidePassword": "Masquer le mot de passe",
+  "fieldRequired": "À remplir",
+  "emailInvalid": "Vérifiez l’adresse e-mail",
+  "accountEmptyTitle": "Pas encore connecté",
+  "accountEmptyBody": "Connectez-vous pour réserver, ou pour gérer votre agence.",
+  "signOut": "Se déconnecter",
+  "language": "Langue",
+  "loadFailedTitle": "Chargement impossible",
+  "retry": "Réessayer",
+  "errorNetwork": "Pas de connexion au serveur. Vérifiez votre réseau.",
+  "errorSession": "Votre session a expiré. Reconnectez-vous.",
+  "errorCredentials": "E-mail ou mot de passe incorrect.",
+  "errorEmailTaken": "Un compte existe déjà avec cet e-mail. Connectez-vous.",
+  "errorDatesTaken": "Ces dates viennent d’être prises. Choisissez-en d’autres.",
+  "errorInvalidDates": "Ces dates ne sont pas possibles. Une location dure de 1 à 90 jours.",
+  "errorBookingClosed": "Cette réservation a déjà changé. La liste est à jour.",
+  "errorPlateTaken": "Vous avez déjà une voiture avec cette plaque.",
+  "errorNotFound": "Cette voiture n’est plus proposée.",
+  "errorUnknown": "Une erreur est survenue. Réessayez.",
+  "perDay": "{price} / jour",
+  "@perDay": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "days": "{n, plural, one{{n} jour} other{{n} jours}}",
+  "@days": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "seats": "{n, plural, one{{n} place} other{{n} places}}",
+  "@seats": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cancelBody": "{car}, {dates}. La voiture sera de nouveau proposée aux autres clients.",
+  "@cancelBody": {
+    "placeholders": {
+      "car": {
+        "type": "String"
+      },
+      "dates": {
+        "type": "String"
+      }
+    }
+  },
+  "carsOut": "{out} sur {all} en location aujourd’hui",
+  "@carsOut": {
+    "placeholders": {
+      "out": {
+        "type": "int"
+      },
+      "all": {
+        "type": "int"
+      }
+    }
+  },
+  "numberBetween": "Entre {min} et {max}",
+  "@numberBetween": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  }
+}

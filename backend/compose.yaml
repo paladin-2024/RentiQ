@@ -1,0 +1,12 @@
+# Development database only.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: rentiq
+      POSTGRES_USER: rentiq
+      POSTGRES_PASSWORD: rentiq
+    ports: ["127.0.0.1:5440:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+volumes:
+  db:
