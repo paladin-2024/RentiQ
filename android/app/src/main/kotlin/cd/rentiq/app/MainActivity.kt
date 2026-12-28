@@ -1,4 +1,4 @@
-package com.example.flutter1
+package cd.rentiq.app
 
 import io.flutter.embedding.android.FlutterActivity
 
